@@ -58,6 +58,10 @@ If you edit on a Mac, you can copy the script and paste it on the iPhone with Un
 pbcopy < year-progress.js
 ```
 
+| Size menu | Home Screen preview | Lock Screen preview |
+|---|---|---|
+| <img src="screenshots/phone-size-menu.webp" width="250" alt="Preview size menu in Scriptable"> | <img src="screenshots/phone-preview-medium.webp" width="250" alt="Medium preview in Scriptable"> | <img src="screenshots/phone-preview-lock-bar.webp" width="250" alt="Lock Screen preview in Scriptable"> |
+
 A preview shows one size at a time and doesn't place a widget. Tap **✕** to close it, then add the widget as described below.
 
 ## Add to the Home Screen
@@ -80,7 +84,11 @@ One script works for every size. Add a separate widget for each size you want.
 5. Tap the widget you added and set **Script** to **Year Progress**.
 6. Tap **Done**.
 
-Until a script is chosen, the widget says **Set up**.
+Until a script is chosen, the widget says **Set up**:
+
+| Before choosing the script | After |
+|---|---|
+| <img src="screenshots/phone-set-up-state.jpg" width="300" alt="Lock Screen widget showing Set up"> | <img src="screenshots/phone-lock-screen.webp" width="300" alt="Lock Screen widget showing 32 days left"> |
 
 ## Widget parameters
 

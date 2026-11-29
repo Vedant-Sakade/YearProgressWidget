@@ -1,5 +1,3 @@
 .DS_Store
 # Local drafts and mockups
 preview*.png
-# Personal phone screenshots, kept on this Mac only
-screenshots/phone-*
